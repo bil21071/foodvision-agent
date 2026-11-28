@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html, body, #root { height: 100%; }
+body {
+  background:
+    radial-gradient(900px 520px at 8% -8%, rgba(156,255,61,.10), transparent 60%),
+    radial-gradient(800px 520px at 100% 0%, rgba(46,230,255,.09), transparent 60%),
+    radial-gradient(700px 500px at 60% 120%, rgba(255,61,110,.07), transparent 60%),
+    linear-gradient(rgba(46,230,255,.045) 1px, transparent 1px) 0 0 / 44px 44px,
+    linear-gradient(90deg, rgba(46,230,255,.045) 1px, transparent 1px) 0 0 / 44px 44px,
+    #05080d;
+}
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #1d2938; border-radius: 10px; border: 2px solid #05080d; }
+::selection { background: rgba(156,255,61,.3); }
+
+.font-display { letter-spacing: -0.015em; }
+.tabular-nums { font-family: "JetBrains Mono Variable", ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+/* glass panel with HUD corner marks */
+.card {
+  @apply relative rounded-3xl border border-cream-300/70 shadow-card backdrop-blur-xl;
+  background: linear-gradient(180deg, rgba(18,27,39,.82), rgba(10,15,22,.86));
+}
+.card::before, .card::after {
+  content: ""; position: absolute; width: 14px; height: 14px; pointer-events: none; opacity: .55;
+}
+.card::before { top: 10px; left: 10px; border-top: 1.5px solid #2ee6ff; border-left: 1.5px solid #2ee6ff; border-top-left-radius: 6px; }
+.card::after { bottom: 10px; right: 10px; border-bottom: 1.5px solid #9cff3d; border-right: 1.5px solid #9cff3d; border-bottom-right-radius: 6px; }
+
+.label { @apply font-mono text-[10.5px] font-semibold uppercase tracking-[0.16em] text-oat-500; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-4 py-2 text-sm font-semibold transition
+  disabled:cursor-not-allowed disabled:opacity-40 focus:outline-none focus-visible:ring-2 focus-visible:ring-herb-400/60; }
+.btn-primary { @apply btn bg-herb-500 text-herb-950 hover:bg-herb-400; box-shadow: 0 0 22px -4px rgba(156,255,61,.55); }
+.btn-ghost { @apply btn border border-cream-300 bg-cream-200/60 text-cocoa-700 hover:border-butter-500/40 hover:text-cocoa-900; }
+.btn-tomato { @apply btn bg-tomato-500 text-white hover:bg-tomato-400; }
+.input { @apply w-full rounded-2xl border border-cream-300 bg-cream-100/80 px-4 py-2.5 text-sm text-cocoa-900
+  placeholder:text-oat-400 focus:border-butter-500/60 focus:outline-none focus:ring-4 focus:ring-butter-500/10; }
+.holo { filter: drop-shadow(0 0 8px rgba(46,230,255,.35)); }
+.neon-text { text-shadow: 0 0 18px rgba(156,255,61,.45); }
+.recipe-card { background: repeating-linear-gradient(rgba(46,230,255,.035) 0 1px, transparent 1px 28px), rgba(8,13,20,.6); }
+.scanline { background: linear-gradient(180deg, transparent, rgba(156,255,61,.18) 45%, rgba(156,255,61,.55) 50%, rgba(156,255,61,.18) 55%, transparent); }
+
+.font-orbit { font-family: "Orbitron Variable", "Space Grotesk Variable", sans-serif; letter-spacing: .06em; }
+.holo-text { background: linear-gradient(100deg, #b8ff6a 0%, #2ee6ff 40%, #e9f6ff 55%, #2ee6ff 70%, #ff3d6e 100%);
+  background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 6s linear infinite; }
+.glitch { position: relative; }
+.glitch::before, .glitch::after { content: attr(data-text); position: absolute; inset: 0; pointer-events: none; }
+.glitch::before { color: #2ee6ff; transform: translate(2px, 0); mix-blend-mode: screen; opacity: .55; clip-path: inset(0 0 55% 0); animation: glitch 3.1s infinite; }
+.glitch::after { color: #ff3d6e; transform: translate(-2px, 0); mix-blend-mode: screen; opacity: .55; clip-path: inset(55% 0 0 0); animation: glitch 2.7s infinite reverse; }
+.ring-dash { stroke-dasharray: 4 10; }

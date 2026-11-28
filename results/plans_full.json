@@ -1,0 +1,163 @@
+{
+  "summary": {
+    "mode": "full",
+    "n": 12,
+    "model": "llama3.1:8b",
+    "pct_plans_using_urgent": 91.66666666666667,
+    "inventory_validity_pct": 100.0,
+    "allergen_violation_pct": 0.0,
+    "no_plan_pct": 8.333333333333334,
+    "overall_valid_pct": 91.66666666666667,
+    "mean_latency_s": 29.97933333333333,
+    "mean_tokens": 815.1666666666666,
+    "mean_attempts": 1.5
+  },
+  "rows": [
+    {
+      "case": 0,
+      "latency_s": 54.297,
+      "tokens": 1027,
+      "attempts": 2,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 1,
+      "latency_s": 13.754,
+      "tokens": 544,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 2,
+      "latency_s": 37.302,
+      "tokens": 1615,
+      "attempts": 3,
+      "no_plan": true,
+      "ok": false,
+      "problems": [
+        "plan contains no recipes"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": false
+    },
+    {
+      "case": 3,
+      "latency_s": 12.734,
+      "tokens": 510,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 4,
+      "latency_s": 15.246,
+      "tokens": 542,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 5,
+      "latency_s": 34.288,
+      "tokens": 1046,
+      "attempts": 2,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 6,
+      "latency_s": 22.937,
+      "tokens": 514,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 7,
+      "latency_s": 26.767,
+      "tokens": 546,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 8,
+      "latency_s": 26.455,
+      "tokens": 560,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 9,
+      "latency_s": 27.235,
+      "tokens": 572,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 10,
+      "latency_s": 45.568,
+      "tokens": 1131,
+      "attempts": 2,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 11,
+      "latency_s": 43.169,
+      "tokens": 1175,
+      "attempts": 2,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    }
+  ]
+}

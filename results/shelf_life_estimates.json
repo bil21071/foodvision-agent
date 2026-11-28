@@ -1,0 +1,25 @@
+{
+  "Prior (FoodKeeper-style)": {
+    "MAE_days": 4.537858670532677,
+    "RMSE_days": 5.135612392931497
+  },
+  "Rule (prior x freshness factor)": {
+    "MAE_days": 5.492239271582433,
+    "RMSE_days": 6.899656467809755
+  },
+  "Learned regression": {
+    "MAE_days": 2.258780913744575,
+    "RMSE_days": 3.0746688739042534
+  },
+  "Fused (Eq. 1)": {
+    "MAE_days": 2.719269026910993,
+    "RMSE_days": 3.735559033087884
+  },
+  "_info": {
+    "mean_total_life_days": 9.207357859531772,
+    "val_mae_learned": 2.3871505511381703,
+    "fusion_weight_w": 0.5724512890527326,
+    "n_test_photos": 1398,
+    "n_test_specimens": 63
+  }
+}

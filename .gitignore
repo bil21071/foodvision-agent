@@ -1,0 +1,63 @@
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# Generated at run time
+foodvision.db
+*.db
+logs/*
+!logs/.gitkeep
+chroma_recipes/
+runs/
+
+# Large files: keep them out of git (store on Google Drive instead)
+weights/*.pt
+!weights/.gitkeep
+*.pt
+freshness_data/
+avocado/
+fridge/
+full_dataset.csv
+data/FoodKeeper-Data.xls
+data/foodkeeper.json
+data/rsl.csv
+
+# web app
+web/settings.json
+web/frontend/node_modules/
+
+# ---- Added before GitHub push ----
+# Secrets
+.env
+*.env
+!.env.example
+
+# AI-assistant / editor folders
+.claude/
+.agents/
+.vscode/
+.idea/
+
+# Big binaries (GitHub rejects files >100 MB) – share weights via Drive / Releases
+*.zip
+*.mp4
+*.crdownload
+weights/res/
+
+# Paper drafts (PDF is kept)
+paper/*.docx
+
+# Scratch test scripts
+w.py
+x.py
+xc.py
+xs.py
+xv.py*
+z.py
+zz.py
+
+# Research paper (kept locally, not published)
+paper/

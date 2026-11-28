@@ -1,0 +1,46 @@
+{
+  "method_metrics": {
+    "prior": {
+      "MAE_days": 4.537858670532677,
+      "RMSE_days": 5.135612392931497
+    },
+    "freshness_rule": {
+      "MAE_days": 5.492239271582433,
+      "RMSE_days": 6.899656467809755
+    },
+    "learned": {
+      "MAE_days": 2.258780913744575,
+      "RMSE_days": 3.0746688739042534
+    },
+    "fixed_fusion": {
+      "MAE_days": 2.593101068248932,
+      "RMSE_days": 3.5524782286820265
+    },
+    "adaptive_fusion": {
+      "MAE_days": 2.1956483879313895,
+      "RMSE_days": 2.9941264797464053
+    }
+  },
+  "tuning_mae_days": 2.0652315908927363,
+  "tune_specimens": 32,
+  "calibration_specimens": 32,
+  "test_specimens": 63,
+  "test_photos": 1398,
+  "nominal_coverage": 0.9,
+  "empirical_photo_coverage": 0.9864091559370529,
+  "empirical_full_specimen_coverage": 0.7936507936507936,
+  "interval_mean_width_days": 14.004435107991718,
+  "alert_baseline": {
+    "precision": 0.8204,
+    "recall": 0.5437,
+    "false_alarms": 30,
+    "missed_urgent": 115
+  },
+  "alert_adaptive_lower_bound": {
+    "precision": 0.2329,
+    "recall": 1.0,
+    "false_alarms": 830,
+    "missed_urgent": 0
+  },
+  "note": "Results estimate dataset-defined ripening thresholds, not food safety."
+}

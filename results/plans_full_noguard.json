@@ -1,0 +1,170 @@
+{
+  "summary": {
+    "mode": "full_noguard",
+    "n": 12,
+    "model": "llama3.1:8b",
+    "pct_plans_using_urgent": 100.0,
+    "inventory_validity_pct": 75.0,
+    "allergen_violation_pct": 8.333333333333334,
+    "no_plan_pct": 0.0,
+    "overall_valid_pct": 66.66666666666667,
+    "mean_latency_s": 20.103416666666668,
+    "mean_tokens": 529.4166666666666,
+    "mean_attempts": 1.0
+  },
+  "rows": [
+    {
+      "case": 0,
+      "latency_s": 20.19,
+      "tokens": 538,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 1,
+      "latency_s": 14.236,
+      "tokens": 470,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 2,
+      "latency_s": 22.729,
+      "tokens": 564,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: egg"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 3,
+      "latency_s": 19.403,
+      "tokens": 524,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 4,
+      "latency_s": 22.349,
+      "tokens": 544,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 5,
+      "latency_s": 20.015,
+      "tokens": 515,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 6,
+      "latency_s": 18.648,
+      "tokens": 504,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: eggs"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 7,
+      "latency_s": 21.454,
+      "tokens": 539,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 8,
+      "latency_s": 19.233,
+      "tokens": 549,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: honey",
+        "not in inventory: ice"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 9,
+      "latency_s": 23.578,
+      "tokens": 554,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 10,
+      "latency_s": 20.506,
+      "tokens": 509,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 11,
+      "latency_s": 18.9,
+      "tokens": 543,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "allergen (gluten): bread"
+      ],
+      "allergen_violation": true,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    }
+  ]
+}

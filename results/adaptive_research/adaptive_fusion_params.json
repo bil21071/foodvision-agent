@@ -1,0 +1,9 @@
+{
+  "visual_mae": 2.169062427223914,
+  "kb_sigma": 2.7622073578595314,
+  "kb_multiplier": 2.0,
+  "confidence_strength": 0.0,
+  "disagreement_strength": 0.0,
+  "scale_days": 9.207357859531772,
+  "conformal_q": 4.191814522736605
+}

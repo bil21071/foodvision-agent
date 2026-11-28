@@ -1,0 +1,199 @@
+{
+  "summary": {
+    "mode": "llm_only",
+    "n": 12,
+    "model": "llama3.1:8b",
+    "pct_plans_using_urgent": 100.0,
+    "inventory_validity_pct": 16.666666666666668,
+    "allergen_violation_pct": 8.333333333333334,
+    "no_plan_pct": 0.0,
+    "overall_valid_pct": 8.333333333333334,
+    "mean_latency_s": 24.12142680208323,
+    "mean_tokens": 295.9166666666667,
+    "mean_attempts": 1.0
+  },
+  "rows": [
+    {
+      "case": 0,
+      "latency_s": 28.363091000000168,
+      "tokens": 345,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: chicken",
+        "not in inventory: lime"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 1,
+      "latency_s": 23.99075058299968,
+      "tokens": 298,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": true,
+      "problems": [],
+      "allergen_violation": false,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    },
+    {
+      "case": 2,
+      "latency_s": 25.307133458999488,
+      "tokens": 304,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: spinach",
+        "not in inventory: lime"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 3,
+      "latency_s": 27.33244987499984,
+      "tokens": 319,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: broccoli",
+        "not in inventory: prawn",
+        "uses no urgent item"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 4,
+      "latency_s": 21.484155957999974,
+      "tokens": 273,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: tomato",
+        "not in inventory: tomato"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 5,
+      "latency_s": 25.552332208000735,
+      "tokens": 306,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: beef",
+        "not in inventory: broccoli",
+        "not in inventory: lettuce",
+        "uses no urgent item",
+        "not in inventory: lettuce"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 6,
+      "latency_s": 25.408102166999925,
+      "tokens": 300,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: beef",
+        "not in inventory: lime",
+        "not in inventory: beef",
+        "not in inventory: carrot"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 7,
+      "latency_s": 17.94999616699988,
+      "tokens": 250,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: mushroom",
+        "not in inventory: cucumber"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 8,
+      "latency_s": 22.153277458000048,
+      "tokens": 291,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: tofu",
+        "not in inventory: carrot"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 9,
+      "latency_s": 19.303074999999808,
+      "tokens": 273,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: capsicum"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 10,
+      "latency_s": 22.152308041999277,
+      "tokens": 253,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "not in inventory: cheese",
+        "not in inventory: cucumber",
+        "not in inventory: cheese"
+      ],
+      "allergen_violation": false,
+      "hallucinated_ingredient": true,
+      "uses_urgent": true
+    },
+    {
+      "case": 11,
+      "latency_s": 30.460449707999942,
+      "tokens": 339,
+      "attempts": 1,
+      "no_plan": false,
+      "ok": false,
+      "problems": [
+        "allergen (gluten): bread"
+      ],
+      "allergen_violation": true,
+      "hallucinated_ingredient": false,
+      "uses_urgent": true
+    }
+  ]
+}

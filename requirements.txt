@@ -1,0 +1,23 @@
+# Python 3.11
+ultralytics>=8.3
+torch>=2.2
+torchvision>=0.17
+timm>=1.0
+opencv-python
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+pyyaml
+pillow
+langgraph>=0.2
+langchain-core>=0.3
+langchain-ollama        # local Llama 3.1 / LLaVA
+langchain-openai        # optional: GPT-4o-mini / GPT-4o
+ollama
+openai
+chromadb
+streamlit>=1.50
+xlrd                    # reads FoodKeeper-Data.xls
+openpyxl                # reads the avocado dataset's .xlsx sheet (prepare_rsl.py)

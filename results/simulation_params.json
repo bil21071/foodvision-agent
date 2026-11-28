@@ -1,0 +1,29 @@
+{
+  "households": 100,
+  "days": 14,
+  "seed": 42,
+  "det_recall": 0.856,
+  "vlm_recall": 0.0,
+  "fresh_acc": 0.9907,
+  "valid_full": 0.9167,
+  "valid_noguard": 0.6667,
+  "valid_llm": 0.0833,
+  "rsl_mae": 2.2588,
+  "rsl_items": [
+    "avocado"
+  ],
+  "kb_spread": 0.3,
+  "beta": 0.4,
+  "tau": 2.0,
+  "meals_per_day": 2,
+  "items_per_meal": 3,
+  "eat_out": 0.2,
+  "visible": 0.6,
+  "follow_plan": 0.9,
+  "follow_reminder": 0.5,
+  "abandon": 0.85,
+  "overbuy": 1.1,
+  "portions_per_meal": 2.5,
+  "sweep": true,
+  "out": "results"
+}
